@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Регистрация — MotoDrive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Регистрация</h1>
+    <h2>Создание аккаунта в мотосалоне</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="login.html">Авторизация</a>
+  </nav>
+
+  <main>
+    <form onsubmit="registerUser(event)">
+      <input type="text" id="full_name" placeholder="ФИО" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="login" placeholder="Логин" required />
+      <input type="password" id="password" placeholder="Пароль" required />
+
+      <select id="role" required>
+        <option value="user">Пользователь</option>
+        <option value="manager">Менеджер</option>
+        <option value="admin">Администратор</option>
+      </select>
+
+      <button type="submit">Зарегистрироваться</button>
+    </form>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

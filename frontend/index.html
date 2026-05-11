@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoDrive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>MotoDrive</h1>
+    <h2>Каталог мотоциклов и заказов мотосалона</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="tasks.html"> Доска задач</a>
+    <a href="login.html">Авторизация</a>
+    <a href="register.html">Регистрация</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="highlight">
+        <h2>Добро пожаловать в MotoDrive</h2>
+        <p>
+          Мини-лендинг MotoDrive.
+        </p>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <h2>Популярные мотоциклы</h2>
+
+      <div class="cards-wrapper">
+
+        <div class="card">
+          <img src="images/1.png" alt="Yamaha R1" />
+          <h3>Yamaha R1</h3>
+          <p>
+            Спортивный мотоцикл для любителей скорости, динамики и агрессивного дизайна.
+          </p>
+          <a href="https://ru.wikipedia.org/wiki/Yamaha_YZF-R1" target="_blank">
+            Подробнее
+          </a>
+        </div>
+
+        <div class="card card-dark">
+          <img src="images/2.png" alt="Yamaha MT-07" />
+          <h3>Yamaha MT-07</h3>
+          <p>
+            Современный нейкед-мотоцикл для города, трассы и ежедневных поездок.
+          </p>
+          <a href="https://en.wikipedia.org/wiki/Yamaha_MT-07" target="_blank">
+            Подробнее
+          </a>
+        </div>
+
+        <div class="card card-light">
+          <img src="images/3.png" alt="Kawasaki Ninja " />
+          <h3>Kawasaki Ninja H2</h3>
+          <p>
+            Яркий спортбайк с выразительным внешним видом и мощным характером.
+          </p>
+          <a href="https://en.wikipedia.org/wiki/Kawasaki_Ninja_H2" target="_blank">
+            Подробнее
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="info">
+      <h2>Характеристики проекта</h2>
+      <ul>
+        <li>Тематика сайта: мотосалон</li>
+        <li>На странице есть каталог мотоциклов</li>
+        <li>Используется база данных PostgreSQL</li>
+        <li>Есть пользователи, товары, заказы и детали заказов</li>
+        <li>Карточки расположены в ряд через display: inline-block</li>
+      </ul>
+    </section>
+
+    <section class="database-section">
+      <h2>Мотоциклы из базы данных</h2>
+      <div id="products-list"></div>
+
+      <h2>Заказы клиентов</h2>
+      <div id="orders-list"></div>
+    </section>
+
+    <section class="user-panel">
+      <div id="user-info"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

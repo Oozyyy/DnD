@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Авторизация — MotoDrive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Авторизация</h1>
+    <h2>Вход в систему мотосалона</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="register.html">Регистрация</a>
+  </nav>
+
+  <main>
+    <form onsubmit="loginUser(event)">
+      <input type="text" id="login" placeholder="Логин" required />
+      <input type="password" id="password" placeholder="Пароль" required />
+      <button type="submit">Войти</button>
+    </form>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Доска задач — MotoDrive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1> MotoDrive | Планирование задач</h1>
+    <h2>Управление задачами мотосалона</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="tasks.html"> Доска задач</a>
+    <a href="login.html">Авторизация</a>
+    <a href="register.html">Регистрация</a>
+  </nav>
+
+  <main>
+    <section class="board-description">
+      <div class="info-block">
+        <p>Эта доска помогает планировать задачи мотосалона: <strong>закупку запчастей, подготовку мотоциклов, тест-драйвы, обслуживание клиентов, рекламные кампании и многое другое</strong>. Перетаскивай карточки между колонками, редактируй, удаляй — всё сохраняется в твоём браузере.</p>
+      </div>
+    </section>
+
+    <section class="task-form">
+      <h3> Добавить новую задачу</h3>
+      <form id="taskForm">
+        <input type="text" id="taskTitle" placeholder="Название задачи" required maxlength="100" />
+        <textarea id="taskDesc" placeholder="Описание (необязательно)" rows="2"></textarea>
+        <input type="date" id="taskDeadline" />
+        <select id="taskStatus">
+          <option value="todo">Нужно сделать</option>
+          <option value="inprogress">В работе</option>
+          <option value="review">На проверке</option>
+          <option value="done">Готово</option>
+        </select>
+        <button type="submit">Добавить задачу</button>
+      </form>
+    </section>
+
+    <section class="filter-panel">
+      <h3>🔍 Фильтр задач</h3>
+      <div class="filters">
+        <label>Статус:
+          <select id="filterStatus">
+            <option value="all">Все</option>
+            <option value="todo">Нужно сделать</option>
+            <option value="inprogress">В работе</option>
+            <option value="review">На проверке</option>
+            <option value="done">Готово</option>
+          </select>
+        </label>
+        <label>Поиск:
+          <input type="text" id="filterSearch" placeholder="Название задачи..." />
+        </label>
+        <button id="clearFiltersBtn">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section class="board">
+      <div class="column" data-status="todo">
+        <div class="column-header">
+          <h3>📋 Нужно сделать</h3>
+          <span class="task-count" id="count-todo">0</span>
+        </div>
+        <div class="task-list" id="todo-list"></div>
+      </div>
+
+      <div class="column" data-status="inprogress">
+        <div class="column-header">
+          <h3>⚙️ В работе</h3>
+          <span class="task-count" id="count-inprogress">0</span>
+        </div>
+        <div class="task-list" id="inprogress-list"></div>
+      </div>
+
+      <div class="column" data-status="review">
+        <div class="column-header">
+          <h3>🔍 На проверке</h3>
+          <span class="task-count" id="count-review">0</span>
+        </div>
+        <div class="task-list" id="review-list"></div>
+      </div>
+
+      <div class="column" data-status="done">
+        <div class="column-header">
+          <h3>✅ Готово</h3>
+          <span class="task-count" id="count-done">0</span>
+        </div>
+        <div class="task-list" id="done-list"></div>
+      </div>
+    </section>
+
+    <div id="notificationArea" class="notification-area"></div>
+  </main>
+
+  <script src="tasks.js"></script>
+</body>
+</html>
